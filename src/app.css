@@ -1,0 +1,27 @@
+:root {
+  --text: #1f2328;
+  --muted: #666;
+  --bg: #fff;
+  --input-bg: #fff;
+  color-scheme: light dark;
+  font: 16px/1.5 system-ui, "Segoe UI", Roboto, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #e5e7eb;
+    --muted: #9ca3af;
+    --bg: #16171d;
+    --input-bg: #1f2028;
+  }
+}
+
+body {
+  margin: 0;
+}
