@@ -5,12 +5,13 @@ CLAUDE.md on top of these.
 
 1. Non-sensitive content only.
 2. Every note has frontmatter: `title`, `type`, `created` (YYYY-MM-DD), `tags`.
-3. Note types: `reference` · `learning` · `decision` · `project` (+ `adr`,
-   `plan`, `scope`, `work-item` inside projects).
+3. Note types: `reference` · `learning` · `decision` · `project` · `goal`
+   (+ `adr`, `plan`, `scope`, `work-item` inside projects).
 4. Names in kebab-case. One idea per note.
 5. Every note earns at least one link. No orphans, no dangling links.
 6. Keep `knowledge/index.md` current — it is the front door.
-7. Every ADR carries a `status` line (proposed → accepted → shipped).
+7. Every ADR carries a `status` line (proposed → accepted → shipped). Every
+   goal carries a `status` line (active → done/dropped) and a `target_date`.
 8. Project work follows the plan model: a `plan` states a `goal`, a `scope`
    slices a plan (`parent`), a `work-item` attaches to a scope or a plan.
    An `adr` records a decision, off to the side of that spine.
